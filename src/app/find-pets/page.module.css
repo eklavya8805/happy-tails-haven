@@ -1,0 +1,256 @@
+.headerSection {
+  background-color: var(--bg-secondary);
+  padding: 40px 0;
+  text-align: center;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.searchDashboard {
+  background-color: var(--card-bg);
+  border-radius: var(--border-radius-lg);
+  border: 1px solid var(--border-color);
+  padding: 30px;
+  margin-top: -30px;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 40px;
+}
+
+.searchForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inputRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 20px;
+}
+
+.filterRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-color);
+}
+
+.searchButton {
+  grid-column: span 1;
+}
+
+.resultsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.resultsCount {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.noResults {
+  text-align: center;
+  padding: 60px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.noResultsSvg {
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  opacity: 0.5;
+}
+
+/* Modal Details Styles */
+.modalBox {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  width: 100%;
+  max-width: 800px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+  animation: slideUp var(--transition-normal) forwards;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+}
+
+.modalImageWrapper {
+  height: 100%;
+  min-height: 300px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-secondary);
+  border-right: 1px solid var(--border-color);
+}
+
+.modalImageSvg {
+  width: 100%;
+  height: 100%;
+}
+
+.modalContent {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+}
+
+.closeButton {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--border-radius-full);
+}
+
+.closeButton:hover {
+  color: var(--accent-primary);
+  background-color: var(--bg-secondary);
+}
+
+.modalTitleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.modalPetName {
+  font-size: 2rem;
+  font-family: var(--font-display);
+}
+
+.modalPetBreed {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.badgesRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.modalSectionTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+}
+
+.characteristicsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.charItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.charIcon {
+  color: var(--success);
+  flex-shrink: 0;
+}
+
+.charIconCross {
+  color: var(--accent-primary);
+  flex-shrink: 0;
+}
+
+.ngoPanel {
+  background-color: var(--bg-secondary);
+  border-radius: var(--border-radius-md);
+  padding: 16px;
+  border: 1px solid var(--border-color);
+}
+
+.ngoName {
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+
+.ngoContact {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.modalActions {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+  .inputRow {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .filterRow {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  
+  .searchDashboard {
+    padding: 20px;
+  }
+  
+  .modalBox {
+    grid-template-columns: 1fr;
+    max-height: 95vh;
+  }
+  
+  .modalImageWrapper {
+    min-height: 240px;
+    height: 240px;
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+  }
+  
+  .modalContent {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 576px) {
+  .filterRow {
+    grid-template-columns: 1fr;
+  }
+  
+  .modalActions {
+    flex-direction: column;
+  }
+  
+  .modalActions .btn {
+    width: 100%;
+  }
+}
